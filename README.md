@@ -48,7 +48,7 @@ outro local (pendrive ou nuvem). Faça isso regularmente.
 
 ## 📞 Suporte
 
-Contato: **preencha aqui com seu WhatsApp/e-mail**
+Contato: lucas.lopes.tech@outlook.com
 
 ---
 
